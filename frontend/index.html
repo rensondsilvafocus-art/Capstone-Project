@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPI ID Directory - Hash Table Visualizer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>UPI ID Directory</h1>
+  <p>Hash table with chaining &middot; 1BAI303 Capstone AAT</p>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Register</h2>
+    <input id="r-upi" placeholder="UPI ID (aman@okaxis)">
+    <input id="r-name" placeholder="Full name">
+    <input id="r-phone" placeholder="Mobile (10 digits)" maxlength="10">
+    <input id="r-bal" type="number" min="0" placeholder="Opening balance (Rs.)">
+    <button id="b-register">Register</button>
+
+    <h2>Look up / Delete</h2>
+    <input id="l-upi" placeholder="UPI ID">
+    <div class="row">
+      <button id="b-lookup">Look up</button>
+      <button id="b-delete" class="danger">Delete</button>
+    </div>
+    <div id="result" class="result"></div>
+
+    <h2>Pay</h2>
+    <input id="p-from" placeholder="Sender UPI ID">
+    <input id="p-to" placeholder="Receiver UPI ID">
+    <input id="p-amt" type="number" min="1" placeholder="Amount (Rs.)">
+    <button id="b-pay">Pay</button>
+
+    <button id="b-demo" class="ghost">Load demo data</button>
+    <button id="b-clear" class="ghost">Clear table</button>
+  </section>
+
+  <section class="panel wide">
+    <h2>Table <span id="stats" class="stats"></span></h2>
+    <div id="table"></div>
+    <h2>Log</h2>
+    <ul id="log"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

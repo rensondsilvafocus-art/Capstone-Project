@@ -1,0 +1,26 @@
+:root{--bg:#f4f7f4;--card:#fff;--text:#1d2a22;--muted:#5f6f66;--accent:#2e7d4f;--border:#d5ded8;--hit:#ffe9a8;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#121714;--card:#1b231e;--text:#e6efe9;--muted:#9bb0a3;--accent:#52b788;--border:#2f3d35;--hit:#5b4a12;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:20px 24px;background:var(--accent);color:#fff}
+header h1{margin:0;font-size:22px}header p{margin:4px 0 0;opacity:.9;font-size:14px}
+main{display:grid;grid-template-columns:320px 1fr;gap:16px;padding:16px;max-width:1200px;margin:auto}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px}
+h2{font-size:15px;margin:16px 0 8px}h2:first-child{margin-top:0}
+input{width:100%;padding:8px 10px;margin-bottom:8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font-size:14px}
+button{padding:8px 14px;border:0;border-radius:6px;background:var(--accent);color:#fff;font-size:14px;cursor:pointer;margin-bottom:6px}
+button.danger{background:var(--bad)}
+button.ghost{background:transparent;color:var(--text);border:1px solid var(--border);margin-top:10px;display:block;width:100%}
+.row{display:flex;gap:8px}
+.result{font-size:13px;white-space:pre-line;color:var(--muted);min-height:18px}
+.stats{font-weight:400;font-size:13px;color:var(--muted);margin-left:8px}
+.bucket{display:flex;align-items:center;gap:6px;margin-bottom:6px;overflow-x:auto}
+.idx{min-width:34px;text-align:center;padding:6px 0;border-radius:6px;background:var(--accent);color:#fff;font-size:13px;font-weight:600}
+.empty{color:var(--muted);font-size:13px}
+.node{padding:6px 10px;border:1px solid var(--border);border-radius:6px;font-size:13px;white-space:nowrap;background:var(--bg)}
+.node.hit{background:var(--hit);border-color:var(--accent)}
+.arrow{color:var(--muted)}
+#log{list-style:none;margin:0;padding:0;max-height:180px;overflow-y:auto;font-size:13px}
+#log li{padding:3px 0;border-bottom:1px solid var(--border)}
+#log li.err{color:var(--bad)}
