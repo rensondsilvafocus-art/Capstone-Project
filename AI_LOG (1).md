@@ -18,7 +18,7 @@ Every prompt from the chat is listed below in the order it was sent. Prompts tha
 
 | 8 | "give me the web application folder for this project" | A web visualiser (`index.html`, `style.css`, `app.js`) with its own hand-written hash table with chaining | |
 | 9 | _[Screenshot of a GitHub Actions warning: Node.js 20 is deprecated, `actions/upload-artifact@v4`]_ | Explained it was a warning, not an error, and suggested updating `upload-artifact` to `v6` in the workflow file | |
-| 10 | "how to get the url for viewing the project" | Explained the repo URL and the GitHub Pages URL, and how to turn Pages on | |
+
 | 11 | "your site is live at?" | Explained that the URL is shown in Settings → Pages and gave the URL pattern | |
 | 12 | "https://github.com/rensondsilvafocus-art/Capstone-Project.git" | Gave the repo link without `.git` and the likely Pages URL | |
 | 13 | "https://github.com/rensondsilvafocus-art/Capstone-Project" | Looked at the public repo page, gave the commits link, and noted which files were or were not pushed | |
