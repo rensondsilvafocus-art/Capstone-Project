@@ -9,7 +9,7 @@ Every prompt from the chat is listed below in the order it was sent. Prompts tha
 
 | # | Prompt (as sent) | What the AI produced | What we changed / fixed ourselves |
 |---|------------------|----------------------|------------------------------------|
-| 1 | _[Screenshot of the Capstone AAT assignment sheet]_ "make a project for upi id" | A menu-driven C program using a hash table with chaining (`upi_directory.c`), a README and an AI log template. The code was compiled and tested | |
+| 1 | _[Screenshot of the Capstone AAT assignment sheet]_ "Generate the core concept behind working of UPI Directory" | A menu-driven C program using a hash table with chaining (`upi_directory.c`), a README and an AI log template. The code was compiled and tested | |
 | 2 | _[Screenshot of VS Code errors: cannot open source file "stdio.h", "stdlib.h", "string.h", "ctype.h"]_ | Explained that VS Code could not find a C compiler, with install steps for Windows, macOS and Linux | |
 | 3 | _[Screenshot of PowerShell: `pacman` is not recognized]_ | Explained that `pacman` only exists inside MSYS2, with steps to install MSYS2, install gcc, add it to PATH and select IntelliSense | |
  `report` + `main`) and wrote `TEAM_PLAN.md`. Pointed out the assignment allows at most 3 students per group |
